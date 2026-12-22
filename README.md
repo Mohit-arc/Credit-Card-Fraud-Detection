@@ -134,10 +134,5 @@ After completing this project, you can understand:
 
 ## Author
 
-**Your Name**
+**Mohit Singh Chouhan**
 
-Add your name and GitHub profile link here before publishing.
-
----
-
-If you find this project useful for learning, you can give the repository a ⭐.
