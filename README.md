@@ -199,6 +199,5 @@ This is an educational Machine Learning project. It is not a production-ready ba
 
 ## Author
 
-**Your Name**
+**Mohit Singh Chouhan**
 
-Replace this with your name and add your GitHub profile link if you want.
