@@ -141,7 +141,7 @@ The notebook displays the top 10 features according to the Random Forest model's
 
 ## 5. Project workflow
 
-![Credit Card Fraud Detection workflow](images/project_workflow.png)
+![Credit Card Fraud Detection workflow](project_workflow.png)
 
 ## 6. Project folder structure
 
