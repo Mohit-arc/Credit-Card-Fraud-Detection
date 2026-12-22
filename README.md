@@ -12,7 +12,7 @@ Credit-card fraud is difficult to identify because fraudulent transactions are m
 
 ### Project workflow
 
-![Project workflow](images/project_workflow.png)
+![Project workflow](project_workflow.png)
 
 1. Load the transaction dataset.
 2. Check and clean the data.
